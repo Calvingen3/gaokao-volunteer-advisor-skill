@@ -1,0 +1,24 @@
+.DS_Store
+
+# Local private data
+private/
+student_submissions/
+reports/
+evidence_packs/
+
+# Generated deliverables
+*.pdf
+*.docx
+*.xlsx
+*.csv
+
+# Local environment and credentials
+.env
+.env.*
+*.key
+*.pem
+*.token
+
+# Tooling caches
+.cache/
+node_modules/
